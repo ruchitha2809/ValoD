@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dance Styles</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: #222;
+      color: white;
+      text-align: center;
+    }
+
+    /* Styles Section */
+    .styles-header {
+      text-align: left;
+      margin: 30px 40px;
+    }
+
+    .styles-header a {
+      background: #bbb;
+      text-decoration: none;
+      padding: 10px 25px;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      color: black;
+      display: inline-block;
+    }
+
+    .styles-header a:hover {
+      background: #999;
+    }
+
+    .styles-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+      padding: 40px;
+      justify-items: center;
+    }
+
+    .style-card a {
+      text-decoration: none;
+      text-align: center;
+      color: white;
+      display: inline-block;
+    }
+
+    /* 🔹 Fixed image size for all */
+    .style-card a img {
+      width: 300px;       /* fixed width */
+      height: 200px;      /* fixed height */
+      border-radius: 12px;
+      margin-bottom: 10px;
+      transition: transform 0.3s ease;
+      object-fit: cover;  /* keeps proportion, crops neatly */
+    }
+
+    .style-card a:hover img {
+      transform: scale(1.05);
+    }
+
+    .style-card a p {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin: 0;
+      transition: color 0.3s ease;
+    }
+
+    .style-card a:hover p {
+      color: #ffcc00;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Styles Section -->
+  <div class="styles-header">
+    <a href="index.html">Styles →</a>
+  </div>
+
+  <div class="styles-grid">
+    <div class="style-card">
+      <a href="poledance.html">
+        <img src="C:/Users/Ruchita/Desktop/Valo D/poledance.jpg" alt="Pole dance">
+        <p>Pole dance</p>
+      </a>
+    </div>
+    <div class="style-card">
+      <a href="hiphop.html">
+        <img src="C:/Users/Ruchita/Desktop/Valo D/hiphop.jpg" alt="Hip-Hop">
+        <p>Hip-Hop</p>
+      </a>
+    </div>
+    <div class="style-card">
+      <a href="breakdance.html">
+        <img src="C:/Users/Ruchita/Desktop/Valo D/break dance.jpg" alt="Break dancing">
+        <p>Break dance</p>
+      </a>
+    </div>
+    <div class="style-card">
+      <a href="bhartanatyam.html">
+        <img src="C:/Users/Ruchita/Desktop/Valo D/bhartanatyam.jpg" alt="Bharathanatyam">
+        <p>Bharatanatyam</p>
+      </a>
+    </div>
+  </div>
+
+</body>
+</html>
